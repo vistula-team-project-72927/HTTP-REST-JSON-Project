@@ -4,12 +4,11 @@
 **HTTP, REST and JSON**
 
 ## Authors
-- Presenter 1: [Add name]
-- Presenter 2: [Add name]
-
+- Tanatswa Mukombe 74330
+- Nenyasha Brendon Chipango 72927
 ## Individual contributions
-- Presenter 1: [Add contribution]
-- Presenter 2: [Add contribution]
+- Tanatswa: Slides 1 to 11
+- Brendon: Slides 12 to 21
 
 ## Contents
 - `pom.xml` — root multi-module Maven project file
