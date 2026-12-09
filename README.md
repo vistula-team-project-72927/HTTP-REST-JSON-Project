@@ -125,3 +125,51 @@ curl http://127.0.0.1:5000/api/orders
 11. OpenAPI Initiative. *OpenAPI Specification*. https://spec.openapis.org/oas/latest.html
 12. Spring Boot Documentation. https://docs.spring.io/spring-boot/
 13. Java `HttpClient` Documentation. https://docs.oracle.com/en/java/javase/17/docs/api/java.net.http/java/net/http/HttpClient.html
+
+Distributed E-Commerce System Using REST API Integration
+
+Project Overview
+
+This project demonstrates communication between two independent Java Spring Boot applications using REST APIs.
+
+The system consists of a Marketplace Service and a Supplier Service. The Marketplace retrieves product information from the Supplier through HTTP requests, allowing both applications to exchange data using JSON.
+
+Applications
+
+1. Supplier Service (Port 5001)
+
+* Manages product information.
+* Uses SQLite for data storage.
+* Provides REST API endpoints for CRUD operations (Create, Read, Update, Delete).
+* Returns product information in JSON format.
+
+2. Marketplace Service (Port 5000)
+
+* Communicates with the external Supplier Service.
+* Retrieves supplier product information.
+* Provides a product catalog through its REST API.
+
+Technologies Used
+
+* Java
+* Spring Boot
+* Spring Web
+* REST API
+* JSON
+* SQLite
+* JDBC
+* Maven
+* IntelliJ IDEA
+* GitHub
+
+How to Run
+
+1. Open both applications in IntelliJ IDEA.
+2. Start SupplierApplication first (port 5001).
+3. Start MarketplaceApplication second (port 5000).
+4. Open the following URL in your browser to test the integration:
+    http://127.0.0.1:5000/api/catalog
+
+Project Objective
+
+The objective is to demonstrate REST API integration, independent application communication, database management and data exchange between distributed Java applications.
