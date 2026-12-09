@@ -174,4 +174,14 @@ Project Objective
 
 The objective is to demonstrate REST API integration, independent application communication, database management and data exchange between distributed Java applications.
 
+PowerPoint Presentation
+https://vistulaedu-my.sharepoint.com/:p:/g/personal/tmukomb1_stu_vistula_edu_pl/IQCijdH-mupqS5rw6t1KFWDyAYuFF8Qepy7wwX_DtRcqCSY?e=4jQfIi
+
+ 
+Youtube Video
+https://youtu.be/92XDGgbnduw?is=9TJSrLYmAx6g2Efm
+
+ 
+Github ReadMe
+https://github.com/vistula-team-project-72927/HTTP-REST-JSON-Project
     
